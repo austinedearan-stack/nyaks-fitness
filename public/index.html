@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a0d0c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/fx.css">
+  <title>Nyaks Fitness</title>
+</head>
+<body>
+  <div class="shell" id="shell" hidden>
+    <aside class="side">
+      <a class="brand" href="#/today"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#b8f23c"/><path d="M9 23V9l14 14V9" fill="none" stroke="#0c1206" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nyaks <b>Fitness</b></span></a>
+      <nav class="nav" id="nav" aria-label="Sections"></nav>
+      <div class="side-foot" id="who"></div>
+    </aside>
+    <header class="topbar">
+      <a class="brand" href="#/today"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#b8f23c"/><path d="M9 23V9l14 14V9" fill="none" stroke="#0c1206" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nyaks <b>Fitness</b></span></a>
+      <div class="top-actions">
+        <span class="top-streak" id="top-streak"></span>
+        <a class="icon-btn" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h3M11 12h9M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></a>
+      </div>
+    </header>
+    <main class="main" id="view"></main>
+    <nav class="tabbar" id="tabbar" aria-label="Sections"></nav>
+  </div>
+  <div id="layer"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

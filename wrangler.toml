@@ -1,0 +1,15 @@
+name = "nyaks-fitness"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+run_worker_first = ["/api/*", "/img/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nyaks-fitness"
+database_id = "8375fcfa-f506-4337-90f2-d9e74ec0eb87"
+migrations_dir = "migrations"

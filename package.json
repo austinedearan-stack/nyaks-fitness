@@ -1,0 +1,15 @@
+{
+  "name": "nyaks-fitness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8790",
+    "db:migrate": "wrangler d1 migrations apply nyaks-fitness --local",
+    "db:migrate:remote": "wrangler d1 migrations apply nyaks-fitness --remote",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
+  }
+}
